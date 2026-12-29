@@ -15,18 +15,27 @@ Around aerosol particles, in microchannels and in vacuum gaps a gas is neither a
 - `paper/rarefied_gas_slip_bounds_v1.pdf`: the paper (v1, 41 pages).
 - `paper/rarefied_gas_slip_bounds_v1.tex`: its LaTeX source.
 - `paper/fig1_ducts_knudsen.pdf, paper/fig2_aerosol_drag.pdf, paper/fig4_onsager_crookes.pdf, paper/fig3_heat_porous.pdf`: the figures.
+- `lean/`: Lean 4 (`v4.37.1`) formalization (`RegistryChallenge.lean`, `RegistrySolution.lean`, `PrintAxioms.lean`, `CLAIM_MAP.tsv`, `WHAT_TO_READ.md`, `scripts/check.sh`).
+- `LICENSE`: copyright and licensing terms.
 - `SHA256SUMS`: checksums of the files.
+
+## Lean 4 verification
+
+Lean 4 source: https://github.com/david44hello/paper_rarefied_gas_slip_bounds/tree/main/lean
+
+The `lean/` folder contains a Lean 4 (`v4.37.1`) formalization of 32 compared statements (`5` direct and `27` conditional, no custom axioms) from Theorems 1–5 of the paper, checked with Lean 4, `nanoda`, and `lake comparator` (`RegistryChallenge.lean`, `RegistrySolution.lean`, `PrintAxioms.lean`, `CLAIM_MAP.tsv`, `WHAT_TO_READ.md`, and `scripts/check.sh`). These statements are proved in an abstract Hilbert-space and Lebesgue-integration setting; the complete concrete 3D kinetic-PDE statements of Theorems 1–5 remain unproved in Lean. Cited kinetic-theory and continuum-PDE assumptions as well as concrete trial-evaluation and reduction steps of this paper's own proof are supplied as explicit typed hypotheses and structure fields rather than proved in this repository (summarized in [`lean/README.md`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/lean/README.md) and [`lean/WHAT_TO_READ.md`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/lean/WHAT_TO_READ.md); read each Lean declaration and its referenced definitions for every hypothesis).
 
 ## License
 
-- The paper (`paper/`): Copyright (C) Dave Goel 2026–now. All rights reserved.
+- The paper (`paper/`) and Lean 4 formalization (`lean/`): Copyright (C) Dave Goel 2026–now. All rights reserved. See [`LICENSE`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/LICENSE).
 
 <!-- TIMESTAMP_PROOFS_START -->
 ## Cryptographic Timestamp Proofs
 
 Independent RFC 3161 and OpenTimestamps (Bitcoin blockchain) cryptographic timestamp proofs for each public release:
 
-- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 19:59:00 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982210** (`2026-12-29 20:41:32 UTC`)
+- **`v1`** — [`timestamps/v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/timestamps/v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/timestamps/v1/SHA256SUMS.txt) (3 files: PDF, TeX source, source archive) | RFC 3161 (DigiCert): `2026-12-29 19:59:00 UTC` (verified) | Bitcoin (OpenTimestamps): **Confirmed in Bitcoin block #982210** (`2026-12-29 20:41:32 UTC`)
+- **`lean_v1`** — [`timestamps/lean_v1/TIMESTAMP_PROOF.md`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/timestamps/lean_v1/TIMESTAMP_PROOF.md) | signed manifest [`timestamps/lean_v1/SHA256SUMS.txt`](https://github.com/david44hello/paper_rarefied_gas_slip_bounds/blob/main/timestamps/lean_v1/SHA256SUMS.txt) (25 files: `lean/`) | RFC 3161 (DigiCert): `2026-12-29 22:38:41 UTC` (verified) | Bitcoin (OpenTimestamps): Pending Bitcoin confirmation (submitted `2026-12-29 22:38 UTC`)
 
 Each proof certifies its own signed `timestamps/<version>/SHA256SUMS.txt` manifest (distinct from any repository root `SHA256SUMS` file), listing the exact files covered by that release timestamp.
 

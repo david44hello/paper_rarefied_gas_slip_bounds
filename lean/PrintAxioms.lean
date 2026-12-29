@@ -1,0 +1,107 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+public import RegistrySolution
+
+/-!
+# Public Axiom Audit (Version 1)
+
+Displays the kernel type and dependency reports of all 32 compared main theorem declarations
+covering Theorems 1–5.
+-/
+
+#check @RarefiedGasSlip.thm1a_cayley_operator
+#print axioms RarefiedGasSlip.thm1a_cayley_operator
+
+#check @RarefiedGasSlip.thm1a_maxwell_cayley_collapse
+#print axioms RarefiedGasSlip.thm1a_maxwell_cayley_collapse
+
+#check @RarefiedGasSlip.thm1b_entropy_production_identity
+#print axioms RarefiedGasSlip.thm1b_entropy_production_identity
+
+#check @RarefiedGasSlip.thm1c1_bulk_odd_extremum
+#print axioms RarefiedGasSlip.thm1c1_bulk_odd_extremum
+
+#check @RarefiedGasSlip.thm1c2_wall_odd_extremum
+#print axioms RarefiedGasSlip.thm1c2_wall_odd_extremum
+
+#check @RarefiedGasSlip.thm1c3_wall_even_extremum
+#print axioms RarefiedGasSlip.thm1c3_wall_even_extremum
+
+#check @RarefiedGasSlip.thm1c_equality_characterization
+#print axioms RarefiedGasSlip.thm1c_equality_characterization
+
+#check @RarefiedGasSlip.thm2a_duct_maxwell_slip_lower_bound
+#print axioms RarefiedGasSlip.thm2a_duct_maxwell_slip_lower_bound
+
+#check @RarefiedGasSlip.thm2a_porous_klinkenberg_loewner
+#print axioms RarefiedGasSlip.thm2a_porous_klinkenberg_loewner
+
+#check @RarefiedGasSlip.thm2a_porous_klinkenberg_monotone
+#print axioms RarefiedGasSlip.thm2a_porous_klinkenberg_monotone
+
+#check @RarefiedGasSlip.thm2b_kramers_slip_bracket
+#print axioms RarefiedGasSlip.thm2b_kramers_slip_bracket
+
+#check @RarefiedGasSlip.thm2c_duct_radial_weight_opt
+#print axioms RarefiedGasSlip.thm2c_duct_radial_weight_opt
+
+#check @RarefiedGasSlip.thm2c_knudsen_minimum_1909
+#print axioms RarefiedGasSlip.thm2c_knudsen_minimum_1909
+
+#check @RarefiedGasSlip.thm3a_drag_stokes_robin_upper_bound
+#print axioms RarefiedGasSlip.thm3a_drag_stokes_robin_upper_bound
+
+#check @RarefiedGasSlip.thm3a_drag_basset_sphere_identity
+#print axioms RarefiedGasSlip.thm3a_drag_basset_sphere_identity
+
+#check @RarefiedGasSlip.thm3a_drag_enclosure_power_upper_bound
+#print axioms RarefiedGasSlip.thm3a_drag_enclosure_power_upper_bound
+
+#check @RarefiedGasSlip.thm3b_epstein_weight_operator
+#print axioms RarefiedGasSlip.thm3b_epstein_weight_operator
+
+#check @RarefiedGasSlip.thm3b_drag_epstein_sphere_constant
+#print axioms RarefiedGasSlip.thm3b_drag_epstein_sphere_constant
+
+#check @RarefiedGasSlip.thm3b_drag_epstein_asymptotic_upper_bound
+#print axioms RarefiedGasSlip.thm3b_drag_epstein_asymptotic_upper_bound
+
+#check @RarefiedGasSlip.thm3c_drag_stress_lower_bound
+#print axioms RarefiedGasSlip.thm3c_drag_stress_lower_bound
+
+#check @RarefiedGasSlip.thm3c_drag_sphere_millikan_lower_bound
+#print axioms RarefiedGasSlip.thm3c_drag_sphere_millikan_lower_bound
+
+#check @RarefiedGasSlip.thm4a_heat_fourier_robin_upper_bound
+#print axioms RarefiedGasSlip.thm4a_heat_fourier_robin_upper_bound
+
+#check @RarefiedGasSlip.thm4a_heat_parallel_plate_endpoints
+#print axioms RarefiedGasSlip.thm4a_heat_parallel_plate_endpoints
+
+#check @RarefiedGasSlip.thm4a_heat_smoluchowski_floor
+#print axioms RarefiedGasSlip.thm4a_heat_smoluchowski_floor
+
+#check @RarefiedGasSlip.thm4b_heat_divfree_lower_bound
+#print axioms RarefiedGasSlip.thm4b_heat_divfree_lower_bound
+
+#check @RarefiedGasSlip.thm4b_heat_parallel_plate_twomode_gap
+#print axioms RarefiedGasSlip.thm4b_heat_parallel_plate_twomode_gap
+
+#check @RarefiedGasSlip.thm4b_heat_concentric_spheres_enclosure
+#print axioms RarefiedGasSlip.thm4b_heat_concentric_spheres_enclosure
+
+#check @RarefiedGasSlip.thm5a_onsager_loewner_sandwich
+#print axioms RarefiedGasSlip.thm5a_onsager_loewner_sandwich
+
+#check @RarefiedGasSlip.thm5a_onsager_schur_elliptope_ceilings
+#print axioms RarefiedGasSlip.thm5a_onsager_schur_elliptope_ceilings
+
+#check @RarefiedGasSlip.thm5b_crookes_reciprocity_and_ceilings
+#print axioms RarefiedGasSlip.thm5b_crookes_reciprocity_and_ceilings
+
+#check @RarefiedGasSlip.thm5b_crookes_anisotropic_and_maxwell
+#print axioms RarefiedGasSlip.thm5b_crookes_anisotropic_and_maxwell
+
+#check @RarefiedGasSlip.thm5b_crookes_shift_invariance_and_counterexample
+#print axioms RarefiedGasSlip.thm5b_crookes_shift_invariance_and_counterexample
